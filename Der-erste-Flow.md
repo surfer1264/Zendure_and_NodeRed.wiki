@@ -14,7 +14,8 @@ Sucht nach "Batterieladezustand (SoC)
 
 ## Der erste Flow
 
-- Ziehe einen **Inject **Knoten in den Arbeitsbereich
+- Öffen den Arbeitsbereich von NodeRed
+- Ziehe einen **Inject **Knoten aus der Palette (links) in den Arbeitsbereich
 - Ziehe einen **current state** Knoten in den Arbeitsbereich
 - Ziehe einen **Debug**-Knoten in den Arbeitsbereich
 
