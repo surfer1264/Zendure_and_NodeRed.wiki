@@ -13,12 +13,12 @@ Welcome to the Zendure_and_NodeRed wiki!
 
 **Ziel dieses Wikis** ist einen einfachen Einstieg in NodeRed in Verbindung mit Zendure Geräten zu bekommen.
 
-Voraussetzung:
+**Voraussetzung**:
 
 - HomeAssistent ist installiert
 - Die [Zendure-HA-Integration](https://github.com/surfer1264/Zendure-Stuff/wiki/Zendure-HA-Basics) ist installiert und benutzbar.
 
-Wichtig:
+**Wichtig**:
 
 - Die kleinen Lektionen bauen aufeinander auf 
 
