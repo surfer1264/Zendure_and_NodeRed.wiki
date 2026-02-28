@@ -10,11 +10,11 @@ NodeRed wird über
 
 Hie gibt es wenig zu tun, achtet auf die SSL-Einstellung
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/fd50d4a2-2563-4937-929f-9a7a9f394ff4" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/7aeb70bf-b457-47d1-ab3e-9ab24742516f" />
 
 # Einstellungen und Starten  
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/21e0b2b5-e9e6-48d9-87d6-7e94457bcdd5" />
+<img width="9009" alt="image" src="https://github.com/user-attachments/assets/e857aad3-18ca-4451-bd35-cb92e997f60d" />
 
 NodeRed sollte nun als Menüeintrag in der Seitenleiste sichtbar sein.
 
