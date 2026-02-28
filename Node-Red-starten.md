@@ -28,9 +28,9 @@ Mit NodeRed "fängt" man diese Events auf und verarbeitet diese in geeigneter Ar
 
 ##  Deploy / Speichern
 
-**Wichtig: **
+**Wichtig:**
 
-Wann immer ihr an FLows arbeitet muss der letzte Schritt ein Deploy sein. Hiermit wird
+Wann immer ihr an Flows arbeitet muss der letzte Schritt ein Deploy sein. Hiermit wird
 - der Flow gespeichert
 - und ablauffähig im HomeAssistent hinterlegt 
 - Flows sind nach einem Deploy sofort aktiv
@@ -38,5 +38,19 @@ Wann immer ihr an FLows arbeitet muss der letzte Schritt ein Deploy sein. Hiermi
 Speichern erfolgt übern den **roten Deploy-Button **
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/a36d5a90-d35f-4959-aaea-68142bcb9a11" />
+
+
+## Debug
+
+Um eine Testbarkeit sicherzustellen, gibt es ein Debug-Register.
+
+Um dieses Debug-Register zu sehen muss man die recht Seitenleiste einblenden. 
+
+Dort findet man das Debug-Register (und andere Register).
+
+Im Debug-Register kann man die Ausgaben der Debug-Nodes sehen oder Ausgaben oder Fehlernachrichten.
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/e04224e4-7fe6-469a-892e-1edcbcbf09b1" />
+
 
 
