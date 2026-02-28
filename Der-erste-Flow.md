@@ -32,7 +32,9 @@ Sucht nach "Batterieladezustand (SoC)
 
 <img width="695" alt="image" src="https://github.com/user-attachments/assets/e62f3930-1299-4ac1-9ca2-c268cb391416" />
 
+<br>
 
+Ein Doppelklick auf eine Node öffnet den Konfigurationsdialog für die jeweilige Node.
 ## Der Inject Knoten
 
 Dieser Knoten startet den Flow
