@@ -6,7 +6,7 @@ Dafür brauchen wir den Namen der Entität des SoC-Level.
 
 ## Name der Entität finden: SoC Level 
 
-Einstellungen => Geräte und Dienste => Zendure HA Integration => Eurer Hub
+Einstellungen => Geräte und Dienste => Zendure HA Integration => Eurer Hub 
 
 Sucht nach "Batterieladezustand (SoC)
 
