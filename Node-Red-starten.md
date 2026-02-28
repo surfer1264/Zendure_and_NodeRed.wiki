@@ -4,8 +4,39 @@ Ihr startet NodeRed über die Seitenleiste
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/db9718a4-c8b1-4514-9389-f35cfa6fd122" />
 
-# Der erste Flow 
+# Das Grundkonzept 
+
+Home Assistent ist ein ereignisorientiertes System. Ständig werden
+- Daten erzeugt
+- ändern sich Daten
+- ändern sich Zustände
+
+Zusammengefasst sind das "Ereignisse" (in Node Red: Events), die auf einen Event-Bus geworfen werden.
+Mit NodeRed "fängt" man diese Events auf und verarbeitet diese in geeigneter Art und Weise.
 
 
+# Der Editor
+
+## Die Nodes Palette
+
+- Hier befinden sich die Elemente mit denen Flows gebaut werden können. 
+- Flows bestehen aus Codeblöcken, die in NodeRed "Nodes" genannt werden.
+- Die Nodes wählt man aus einer Palette aus. EINfach mit Drag und Drop in das Editorfenster ziehen
+
+<img width="180" height="514" alt="image" src="https://github.com/user-attachments/assets/1a5e9ff7-f396-4d8e-bd39-eac7ae95d796" />
+
+
+##  Deploy / Speichern
+
+**Wichtig: **
+
+Wann immer ihr an FLows arbeitet muss der letzte Schritt ein Deploy sein. Hiermit wird
+- der Flow gespeichert
+- und ablauffähig im HomeAssistent hinterlegt 
+- Flows sind nach einem Deploy sofort aktiv
+
+Speichern erfolgt übern den **roten Deploy-Button **
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/a36d5a90-d35f-4959-aaea-68142bcb9a11" />
 
 
