@@ -23,8 +23,8 @@ Sucht nach "Batterieladezustand (SoC)
 
 - Der Blaue Punkt zeigt an: **Neu** oder **Änderung** des Flows
 - Das rote Dreieck zeigt an: **Fehler** oder **keine korrekte KOnfiguration
-
-Wir verbinden die Knoten
+<br>
+Wir verbinden die Knoten (einfach mit der Maus)
 
 <img width="695" alt="image" src="https://github.com/user-attachments/assets/e62f3930-1299-4ac1-9ca2-c268cb391416" />
 
