@@ -3,7 +3,7 @@
 [Node-RED](https://nodered.org/) 
 
 - ist ein grafisches Programmierwerkzeug um Geräte, Daten, Dienste miteinaner zu verbinden.
-- bietet einen browserbasierten Editor, der das einfache Verbinden von Abläufen mithilfe der großen Auswahl an Knoten im Palette ermöglicht, die mit einem einzigen Klick in seiner Laufzeitumgebung bereitgestellt werden können.
+- bietet einen browserbasierten Editor, der das einfache Verbinden von Abläufen mithilfe der großen Auswahl an Knoten ermöglicht, die mit einem einzigen Klick in seiner Laufzeitumgebung bereitgestellt werden können.
 - ist hervorragend in das Ökosystem von HomeAssistent integriert.
 - bietet höchste Flexibilität in der Automatisierung
 - durch Einbindung von Java-Script sehr flexibel (aber kein Muss)
