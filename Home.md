@@ -6,9 +6,10 @@ Welcome to the Zendure_and_NodeRed wiki!
 - bietet einen browserbasierten Editor, der das einfache Verbinden von Abläufen mithilfe der großen Auswahl an Knoten im Palette ermöglicht, die mit einem einzigen Klick in seiner Laufzeitumgebung bereitgestellt werden können.
 - ist hervorragend in das Ökosystem von HomeAssistent integriert.
 - bietet höchste Flexibilität in der Automatisierung
+- durch Einbindung von Java-Script sehr flexibel (aber kein Muss)
 
 
-Ziel dieses Wikis ist einen einfachen Einstieg in NodeRed in Verbindung mit Zendure Geräten zu bekommen.
+**Ziel dieses Wikis** ist einen einfachen Einstieg in NodeRed in Verbindung mit Zendure Geräten zu bekommen.
 
 Voraussetzung:
 
