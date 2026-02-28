@@ -6,6 +6,13 @@ ist ein grafisches Programmierwerkzeug um Geräte, Daten, Dienste miteinaner zu 
 
 Es bietet einen browserbasierten Editor, der das einfache Verbinden von Abläufen mithilfe der großen Auswahl an Knoten im Palette ermöglicht, die mit einem einzigen Klick in seiner Laufzeitumgebung bereitgestellt werden können.“
 
+Ziel dieses Wikis ist einen einfachen Einstieg in NodeRed in Verbindung mit Zendure Geräten zu bekommen.
+
+Voraussetzung:
+
+- HomeAssistent ist installiert
+- Die Zendure-HA-Integration ist installiert und benutzbar.
+
 
 <img width="720" height="399" alt="image" src="https://github.com/user-attachments/assets/ffd90870-8797-464c-95ca-3c92d05c9a07" />
 
