@@ -51,6 +51,7 @@ Hiermit fragen wir den Zustand unseres SoC-Levels ab
 
 <img width="900"  alt="image" src="https://github.com/user-attachments/assets/1f92415f-e787-430a-8747-9b93a1ed87fa" />
 
+
 ## Der Debug Knoten
 
 ...ist hilfreich um die Ergebnisse der vorhergehenden Knoten sichtbar zu machen.
@@ -62,9 +63,11 @@ Hiermit fragen wir den Zustand unseres SoC-Levels ab
 
 ## Deploy
 
-Das rote Dreieck ist verschwunden
+**Das rote Dreieck ist verschwunden**
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/9ef716e8-311a-4339-99a8-89b7a905ca26" />
+
+<br>
 
 **Deploy** Button rechts oben drücken
 
@@ -77,10 +80,16 @@ oder
 
 Ihr auf den Knopf vor dem Inject-Knoten gedrückt habt (roter Pfeil im Bild)
 
-dann sollte das Ergebnis in der rechten Seitenleiste im Debug-Register, wie folgt aussehen
+dann sollte das Ergebnis in der rechten Seitenleiste im Debug-Register, wie folgt aussehen:
+
+- Im Debug-Register steht der Wert der Entität des SoC: 78
+- Unter dem current-State Knoten kann man ebenfalls den aktuellen Zustandswert sehen.
+
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/a59a3e71-4027-4930-89aa-393726e2d7f5" />
 
+
+## Der erste Flow ist gebaut 🎉 
 
 
 
