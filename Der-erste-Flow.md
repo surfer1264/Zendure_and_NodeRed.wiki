@@ -14,6 +14,8 @@ Sucht nach "Batterieladezustand (SoC)
 
 ## Der erste Flow
 
+1️⃣ 
+
 - Öffen den Arbeitsbereich von NodeRed
 - Ziehe einen **Inject **Knoten aus der Palette (links) in den Arbeitsbereich
 - Ziehe einen **current state** Knoten in den Arbeitsbereich
@@ -22,9 +24,11 @@ Sucht nach "Batterieladezustand (SoC)
 <img width="942" height="508" alt="image" src="https://github.com/user-attachments/assets/cb4d3a4d-e77f-478a-901e-023c29bb8edd" />
 
 - Der Blaue Punkt zeigt an: **Neu** oder **Änderung** des Flows
-- Das rote Dreieck zeigt an: **Fehler** oder **keine korrekte KOnfiguration
+- Das rote Dreieck zeigt an: **Fehler** oder **keine korrekte Konfiguration**
+
 <br>
-Wir verbinden die Knoten (einfach mit der Maus)
+
+2️⃣ Wir verbinden die Knoten (einfach mit der Maus)
 
 <img width="695" alt="image" src="https://github.com/user-attachments/assets/e62f3930-1299-4ac1-9ca2-c268cb391416" />
 
@@ -47,7 +51,35 @@ Hiermit fragen wir den Zustand unseres SoC-Levels ab
 
 <img width="1278" height="767" alt="image" src="https://github.com/user-attachments/assets/1f92415f-e787-430a-8747-9b93a1ed87fa" />
 
+## Der Debug Knoten
 
+...ist hilfreich um die Ergebnisse der vorhergehenden Knoten sichtbar zu machen.
+
+...hier gibt es zunächst nicht viel zu konfigurieren
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/d449cd2c-cebe-456a-809d-9008e3e9818a" />
+
+
+## Deploy
+
+Das rote Dreieck ist verschwunden
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9ef716e8-311a-4339-99a8-89b7a905ca26" />
+
+**Deploy** Button rechts oben drücken
+
+
+## Ergebnis
+
+Wenn Ihr im Inject-Knoten, den Haken gesetzt habt für sofortiges Ausführen
+
+oder 
+
+Ihr auf den Knopf vor dem Inject-Knoten gedrückt habt (roter Pfeil im Bild)
+
+dann sollte das Ergebnis in der rechten Seitenleiste im Debug-Register, wie folgt aussehen
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/a59a3e71-4027-4930-89aa-393726e2d7f5" />
 
 
 
