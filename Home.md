@@ -13,6 +13,10 @@ Voraussetzung:
 - HomeAssistent ist installiert
 - Die [Zendure-HA-Integration](https://github.com/surfer1264/Zendure-Stuff/wiki/Zendure-HA-Basics) ist installiert und benutzbar.
 
+Wichtig:
+
+- Die kleinen Lektionen bauen aufeinander auf 
+
 
 <img width="720" height="399" alt="image" src="https://github.com/user-attachments/assets/ffd90870-8797-464c-95ca-3c92d05c9a07" />
 
