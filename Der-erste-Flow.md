@@ -42,6 +42,10 @@ Dieser Knoten startet den Flow
 - einmalig bei Start, automatisch, wenn das  passende Häckchen gesetzt ist
 - regelmäßig, wenn die Wiederholung gesetzt ist
 
+
+Ein Doppelklick auf den Node öffnet den jeweiligen Konfigurationsdialog
+
+
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/e3056d1f-490b-4975-b15b-f024f4011981" />
 
 ## Der current-state Knoten
