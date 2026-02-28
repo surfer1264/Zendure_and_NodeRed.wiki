@@ -7,6 +7,8 @@ Welcome to the Zendure_and_NodeRed wiki!
 - ist hervorragend in das Ökosystem von HomeAssistent integriert.
 - bietet höchste Flexibilität in der Automatisierung
 - durch Einbindung von Java-Script sehr flexibel (aber kein Muss)
+- sehr umfangreich dokumentiert
+- OpenSource
 
 
 **Ziel dieses Wikis** ist einen einfachen Einstieg in NodeRed in Verbindung mit Zendure Geräten zu bekommen.
