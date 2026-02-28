@@ -11,7 +11,7 @@ Ziel dieses Wikis ist einen einfachen Einstieg in NodeRed in Verbindung mit Zend
 Voraussetzung:
 
 - HomeAssistent ist installiert
-- Die Zendure-HA-Integration ist installiert und benutzbar.
+- Die [Zendure-HA-Integration](https://github.com/surfer1264/Zendure-Stuff/wiki/Zendure-HA-Basics) ist installiert und benutzbar.
 
 
 <img width="720" height="399" alt="image" src="https://github.com/user-attachments/assets/ffd90870-8797-464c-95ca-3c92d05c9a07" />
