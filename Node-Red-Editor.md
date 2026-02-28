@@ -21,7 +21,7 @@ Mit NodeRed "fängt" man diese Events auf und verarbeitet diese in geeigneter Ar
 
 - Hier befinden sich die Elemente mit denen Flows gebaut werden können. 
 - Flows bestehen aus Codeblöcken, die in NodeRed "Nodes" genannt werden.
-- Die Nodes wählt man aus einer Palette aus. EINfach mit Drag und Drop in das Editorfenster ziehen
+- Die Nodes wählt man aus einer Palette aus. Einfach mit Drag und Drop in das Editorfenster ziehen
 
 <img width="180" height="514" alt="image" src="https://github.com/user-attachments/assets/1a5e9ff7-f396-4d8e-bd39-eac7ae95d796" />
 
