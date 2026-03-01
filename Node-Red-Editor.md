@@ -1,6 +1,6 @@
 # Der Start 
 
-Ihr startet NodeRed über die Seitenleiste
+Ihr startet NodeRed über die linke Seitenleiste.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/db9718a4-c8b1-4514-9389-f35cfa6fd122" />
 
@@ -11,8 +11,8 @@ Home Assistent ist ein ereignisorientiertes System. Ständig werden
 - ändern sich Daten
 - ändern sich Zustände
 
-Zusammengefasst sind das "Ereignisse" (in Node Red: Events), die auf einen Event-Bus geworfen werden.
-Mit NodeRed "fängt" man diese Events auf und verarbeitet diese in geeigneter Art und Weise.
+Zusammengefasst sind das **"Ereignisse"** (in Node Red: **Events**), die auf einen Event-Bus geworfen werden.
+Mit NodeRed "fängt" man diese **Events** auf und verarbeitet diese in geeigneter Art und Weise.
 
 
 # Der Editor
@@ -20,8 +20,8 @@ Mit NodeRed "fängt" man diese Events auf und verarbeitet diese in geeigneter Ar
 ## Die Nodes Palette
 
 - Hier befinden sich die Elemente mit denen Flows gebaut werden können. 
-- Flows bestehen aus Codeblöcken, die in NodeRed "Nodes" genannt werden.
-- Die Nodes wählt man aus einer Palette aus. Einfach mit Drag und Drop in das Editorfenster ziehen
+- Flows bestehen aus Codeblöcken, die in NodeRed "**Nodes**" genannt werden.
+- Die Nodes wählt man aus einer Palette aus. Diese werden einfach mit Drag und Drop in das Editorfenster gezogen.
 
 <img width="180" height="514" alt="image" src="https://github.com/user-attachments/assets/1a5e9ff7-f396-4d8e-bd39-eac7ae95d796" />
 
@@ -30,25 +30,26 @@ Mit NodeRed "fängt" man diese Events auf und verarbeitet diese in geeigneter Ar
 
 **Wichtig:**
 
-Wann immer ihr an Flows arbeitet muss der letzte Schritt ein Deploy sein. Hiermit wird
-- der Flow gespeichert
+Es gibt keinen klassischen Speicherdialog.
+Wann immer ihr an Flows arbeitet muss der letzte Schritt ein **Übernehmen/Deploy** sein. Hiermit wird
+- der Flow gespeichert (in der zentralen _flows.json_)
 - und ablauffähig im HomeAssistent hinterlegt 
-- Flows sind nach einem Deploy sofort aktiv
+- Flows sind nach einem Deploy sofort aktiv.
 
-Speichern erfolgt übern den **roten Deploy-Button **
+Speichern erfolgt übern den **roten Deploy-Button** (rechts oben)
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/a36d5a90-d35f-4959-aaea-68142bcb9a11" />
 
 
 ## Debug
 
-Um eine Testbarkeit sicherzustellen, gibt es ein Debug-Register.
+Um eine Testbarkeit sicherzustellen, gibt es ein **Debug-Register**.
 
-Um dieses Debug-Register zu sehen muss man die recht Seitenleiste einblenden. 
+Um dieses Debug-Register zu sehen muss man die **rechte Seitenleiste** einblenden. 
 
-Dort findet man das Debug-Register (und andere Register).
+Dort findet man das **Debug-Register** (und weitere).
 
-Im Debug-Register kann man die Ausgaben der Debug-Nodes sehen oder Ausgaben oder Fehlernachrichten.
+Im Debug-Register kann man die Ausgaben der **Debug-Nodes** (später mehr) sehen oder Ausgaben und Fehlernachrichten.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/e04224e4-7fe6-469a-892e-1edcbcbf09b1" />
 
