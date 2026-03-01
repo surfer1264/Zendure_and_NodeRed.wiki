@@ -1,14 +1,14 @@
 # Der erste Flow 
 
-Wir wollen den SoC Level unseres Solarflow-Hubs auslesen und in der Debug-Spalte ausgeben.
+Wir wollen den **SoC Level** (Ladezustands) unseres Solarflow-Hubs auslesen und in der Debug-Spalte ausgeben.
 
-Dafür brauchen wir den Namen der Entität des SoC-Level.
+Dafür brauchen wir den Namen der Entität des SoC-Level. Dieser Schritt ist nicht unbedingt notwendig, aber jeder sollte wissen, wo er die Namen der Entitäten der Geräte findet. Bei 100 Geräten sind existieren schnell 1000 Entitäten. Kein Mensch kann sich das merken.
 
 ## Name der Entität finden: SoC Level 
 
-Einstellungen => Geräte und Dienste => Zendure HA Integration => Eurer Hub 
+**Einstellungen** => **Geräte und Dienste** => **Zendure HA Integration** => Eurer Hub 
 
-Sucht nach "Batterieladezustand (SoC)
+Sucht nach "Batterieladezustand (SoC)" und kopiert den Namen in die Zwischenablage.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/c677d946-4f9e-47f3-acd3-b25da3d061e5" />
 
