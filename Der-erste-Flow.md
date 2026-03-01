@@ -73,7 +73,7 @@ Hiermit fragen wir den Zustand unseres SoC-Levels ab
 ## Deploy
 
 Nachdem wir den **current state** Knoten konfiguriert haben ist **das rote Dreieck verschwunden**. Der Flow kann fehlerfrei gespeichert werden.
-**Deploy** Button rechts oben drücken.
+**Deploy** Button rechts oben drücken. Danach verschwinden auch die blauen Punkte.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/9ef716e8-311a-4339-99a8-89b7a905ca26" />
 
