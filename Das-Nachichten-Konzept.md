@@ -39,6 +39,7 @@ Hier können wir sehen, was der "cuurent state" Knoten geliefert hat:
 
 - msg.payload: entity.state als string => **payload: "39"**
   - dem Feld _payload_ ist der Wert von _entity.state_ zugewiesen
+  - übersetzt: entity.state ist der Status (Wert) des Batteriezustandes (39), den wir in dem Knoten abgefragt haben.
 - msg.data: entity => data: object 
   - dem Feld _data_ ist das _(Daten-)Objekt der Entität_ mit allen seinen Attributen zugewiesen worden.
 
