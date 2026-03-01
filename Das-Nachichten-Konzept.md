@@ -6,7 +6,7 @@ Jeder Knoten
 * kann Messages anreichern
 
 Das Format ist ein JSON-Format entweder als
-* Name-Wert-Paar "anwesend": true
+* Name-Wert-Paar, z.B.: "anwesend": true
 * Liste (Tabelle von Werten)
 
 ## Das Nachrichtenobjekt
