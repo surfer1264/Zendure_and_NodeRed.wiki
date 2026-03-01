@@ -14,6 +14,8 @@ Sucht nach "Batterieladezustand (SoC)" und kopiert den Namen in die Zwischenabla
 
 ## Der erste Flow
 
+Lernen durch Machen
+
 1️⃣ 
 
 - Öffne den Arbeitsbereich von NodeRed
