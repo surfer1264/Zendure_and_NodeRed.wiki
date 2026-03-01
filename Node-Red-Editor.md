@@ -45,7 +45,7 @@ Speichern erfolgt übern den **roten Deploy-Button** (rechts oben)
 
 Um eine Testbarkeit sicherzustellen, gibt es ein **Debug-Register**.
 
-Um dieses Debug-Register zu sehen muss man die **rechte Seitenleiste** einblenden. 
+Um dieses Debug-Register zu sehen muss man die **rechte Seitenleiste** einblenden (aufziehen, siehe Pfeil) 
 
 Dort findet man das **Debug-Register** (und weitere).
 
