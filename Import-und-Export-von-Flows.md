@@ -141,11 +141,11 @@ Das Ergebnis unserer bisherigen Übung sieht dann so aus, dies ist der Code der 
 
 ## Import
 
-Der Import erfolgt über fast den gleichen Weg. Öffnet rechts oben das Kontextmenü. Wählt **Import**
+Der Import erfolgt über fast den gleichen Weg. Öffnet rechts oben das Kontextmenü. Wählt **Import** Die Importfunktion ist selbsterklärend.
 
-- Flow aus der Zwischenablage einfügen
+- Flow aus der Zwischenablage einfügen (z.B: nach Copy eines Flows von der Community - GitHub&Co)
 - Flow aus dem Dateisystem hochladen
-- FLowroutinen in den aktuellen Flow laden, oder einen neuen FLow anlegen 
+- Flowroutinen in den aktuellen Flow laden, oder einen neuen FLow anlegen 
 
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/55062791-5826-400d-a989-00e8a941b90c" />
