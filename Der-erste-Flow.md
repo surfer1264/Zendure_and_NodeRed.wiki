@@ -34,10 +34,10 @@ Sucht nach "Batterieladezustand (SoC)" und kopiert den Namen in die Zwischenabla
 
 <br>
 
-Ein Doppelklick auf eine Node öffnet den Konfigurationsdialog für die jeweilige Node.
+Ein **Doppelklick** auf eine Node öffnet den **Konfigurationsdialog** für die jeweilige Node.
 ## Der Inject Knoten
 
-Dieser Knoten startet den Flow
+Dieser Knoten startet einen Flow
 - entweder manuell 
 - einmalig bei Start, automatisch, wenn das  passende Häckchen gesetzt ist
 - regelmäßig, wenn die Wiederholung gesetzt ist
