@@ -1,9 +1,9 @@
 NodeRed lebt von Nachrichten (**Messages**)
 
-Jeder Knoten gibt
+Jeder Knoten 
 * erzeugt Messages
-* gibt Messages weiter
-* reichert Messages an
+* gibt seine Messages weiter an den nächsten Knoten
+* kann Messages anreichern
 
 Das Format ist ein JSON-Format entweder als
 * Name-Wert-Paar "anwesend": true
@@ -40,6 +40,6 @@ Hier können wir sehen, was der "cuurent state" Knoten geliefert hat:
 - msg.payload: entity.state als string => **payload: "39"**
   - dem Feld _payload_ ist der Wert von _entity.state_ zugewiesen
 - msg.data: entity => data: object 
-  - dem Feld _data_ ist das (ein) _(Daten-)Objekt der Entität_ mit allen seinen Attributen zugewiesen worden
+  - dem Feld _data_ ist das _(Daten-)Objekt der Entität_ mit allen seinen Attributen zugewiesen worden.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/425a4d8a-9503-4f4b-9dfe-d73be17b79e5" />
