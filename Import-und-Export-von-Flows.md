@@ -1,4 +1,4 @@
-NodeRed speichert seine Flows nicht oin diversen Strukturen ab, sondern in exakt einer Datei mit dem Namen _flows.json_.
+NodeRed speichert seine Flows nicht in Einzeldateien ab, sondern in exakt einer Datei mit dem Namen _flows.json_.
 
 Möchte man Flows mit der Community austauschen nutzt man Import/Export-Funktionen im HA Editor
 
