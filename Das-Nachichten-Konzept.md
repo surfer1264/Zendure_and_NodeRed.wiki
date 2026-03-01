@@ -33,7 +33,7 @@ Und das schauen wir uns im Ergebnis gleich an, nach Ablauf des Flows.
 
 
 4️⃣ 
-Wir starten den Flow und blenden die rechte Seitenleiste mit dem Debug-Register ein. Das Debug-Register enthält nun die NAchricht, die der Debug-Node ausgibt.
+Wir starten den Flow und blenden die rechte Seitenleiste mit dem Debug-Register ein. Das Debug-Register enthält nun die Nachricht, die der Debug-Node ausgibt.
 
 Hier können wir sehen, was der "cuurent state" Knoten geliefert hat:
 
