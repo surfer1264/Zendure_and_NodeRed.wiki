@@ -30,7 +30,7 @@ Lernen durch Machen
 
 <br>
 
-2️⃣ Wir verbinden die Knoten (einfach mit der Maus)
+2️⃣ Wir verbinden die Knoten zunächst (einfach mit der Maus), und schauen uns dann die Konfigurationsdialoge für jeden Knoten an.
 
 <img width="695" alt="image" src="https://github.com/user-attachments/assets/e62f3930-1299-4ac1-9ca2-c268cb391416" />
 
