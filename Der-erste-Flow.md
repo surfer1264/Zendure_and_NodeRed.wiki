@@ -56,6 +56,7 @@ Hiermit fragen wir den Zustand unseres SoC-Levels ab
 
 - Wir vergeben einen Namen "SoC"
 - Wir suchen die Entität des Batteriezustandes unseres Solarflow aus der Liste der Entitäten heraus. (Feld Entity-ID)
+- Fertig
 
 <img width="900"  alt="image" src="https://github.com/user-attachments/assets/1f92415f-e787-430a-8747-9b93a1ed87fa" />
 
