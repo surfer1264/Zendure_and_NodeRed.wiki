@@ -12,7 +12,7 @@ Hier können wir wählen, ob wir alle oder den aktuellen Flow exportieren wollen
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/51375a76-0a18-46f1-990e-3470abe48e31" />
 
-Das Ergebnis unserer bisherigen Übung sieht dann so aus, dies ist der Code der drei Nodes, wei oben abgebildet:
+Das Ergebnis unserer bisherigen Übung sieht dann so aus, dies ist der Code der drei Nodes, wie oben abgebildet:
 
 ```
 [
