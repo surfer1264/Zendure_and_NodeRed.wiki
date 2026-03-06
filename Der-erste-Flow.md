@@ -98,7 +98,11 @@ dann sollte das Ergebnis in der rechten Seitenleiste im Debug-Register, wie folg
 
 ## Der erste Flow ist gebaut 🎉 
 
+## Kontrollfrage
 
+1. Wo findet man die Sesnornamen? 
+ - Einstellungen => Geräte/Dienste => passende Integration wählen
+ - Einstellungen => Geräte/Dienste => Entitäten
 
 
 
