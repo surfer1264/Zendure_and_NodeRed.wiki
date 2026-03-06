@@ -18,3 +18,6 @@ Hie gibt es wenig zu tun, achtet auf die SSL-Einstellung
 
 NodeRed sollte nun als Menüeintrag in der linken Seitenleiste von HomeAssistent sichtbar sein.
 
+# Kontrollfrage
+
+Ist NodeRed in der linken Seitenleiste sichtbar?
