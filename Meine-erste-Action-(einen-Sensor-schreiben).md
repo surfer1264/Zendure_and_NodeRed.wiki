@@ -37,4 +37,24 @@ Nach Abschluss existiert:  `input_boolean.batterie_kritisch`
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/a281a166-d256-4051-9aa1-c47125848692" />
 
+- Deploy nicht vergessen
+
+Was macht der Knoten?
+
+- Die action `input_boolean.turn_on` setzt den Sensor `input_boolean.batterie_kritisch` auf "on"
+- 
+## Kontrollübung
+
+- Ergänzt den FLow um einen weiteren current-state-Knoten (der gleiche Node wie für das Auslesen des SoC)
+- Lest in diesem Knoten den `input_boolean.batterie_kritisch` aus
+- Deploy
+- Flow starten (durch Klick) auf den Inject Button
+
+Wenn alles richtig gemacht wurde, dann 
+- wurde der SoC ausgelesen (im Bild 54%)
+- wurde der `input_boolean.turn_on` ausgeführt erfolgreich 
+- wurde Batterie_kritisch ausgelesen und zeigt den Status `on at Mar 6 21:45`
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/8c2b117a-d4d0-4c3d-9a21-8ac7fa29b22a" />
+
 
