@@ -53,5 +53,16 @@ Im Debug-Register kann man die Ausgaben der **Debug-Nodes** (später mehr) sehen
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/e04224e4-7fe6-469a-892e-1edcbcbf09b1" />
 
+## Kontrollfrage
+
+1. Wo befindet sich die Node-Palette (in der linken Seitenleiste des NodeRed-Editors)
+2. Wie spiechert man einen Flow? (rechts oben Übernahme (deploy))
+3. Wo befindet sich das Debug-Register? (in der rechten Seitenleiste des NodeRed-Editors)
+4. Wo sieht man die Ausgaben der Debug-Knoten oder Fehlermeldungen? (im Debug-Register)
+5. Wie öffnet man die rechte Seitenleiste? (mit der Maus am Rand des Fensters aufziehen) 
+
+
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/b9f2a2f9-a359-404d-b839-1bba5bc00ac7" />
 
 
