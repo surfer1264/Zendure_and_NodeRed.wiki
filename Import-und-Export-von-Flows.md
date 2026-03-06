@@ -150,3 +150,7 @@ Der Import erfolgt über fast den gleichen Weg. Öffnet rechts oben das Kontextm
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/55062791-5826-400d-a989-00e8a941b90c" />
 
+## Kontrollübung
+
+1. Exportiere Deinen Code des ersten Testflows
+2. Importiere den Flow in einen neuen Flow-Tab
