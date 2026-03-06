@@ -4,13 +4,12 @@ Nun wollen wir Daten schreiben (mit der **action**-Node)
 
 Wir nutzen den bestehenden Testflow und erweitern diesen.
 - Wir lesen den SoC aus (wie bisher)
-- Wir setzen einen Sensor auf den Wert "On".
+- Wir legen einen Helfer an in HA
+- Wir setzen den Helfer-Sensor auf den Wert "On".
 
 (Hier gehts erstmal nur ums technische, nicht fachliche sinnvoll)
 
 ## mein erster Helfer in HA
-
-Zunächst legen wir uns eine Helfer-Entität an.
 
 Ein Helfer ist eine Entität (oder Sensor), den wir selbst verwalten in HA und die nicht durch ein Gerät oder eine Integration zur Verfügung gestellt wird.
 
@@ -45,7 +44,7 @@ Was macht der Knoten?
 - 
 ## Kontrollübung
 
-- Ergänzt den FLow um einen weiteren current-state-Knoten (der gleiche Node wie für das Auslesen des SoC)
+- Ergänzt den Flow um einen weiteren **current-state-Knoten** (der gleiche Node wie für das Auslesen des SoC)
 - Lest in diesem Knoten den `input_boolean.batterie_kritisch` aus
 - Deploy
 - Flow starten (durch Klick) auf den Inject Button
