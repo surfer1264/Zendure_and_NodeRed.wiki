@@ -100,9 +100,11 @@ dann sollte das Ergebnis in der rechten Seitenleiste im Debug-Register, wie folg
 
 ## Kontrollfrage
 
-1. Wo findet man die Sesnornamen? 
+1. Wo findet man die Sensnornamen? 
  - Einstellungen => Geräte/Dienste => passende Integration wählen
  - Einstellungen => Geräte/Dienste => Entitäten
+2. Wie öffnet man den Konfigurationsdialog einer Node? (Doppelklick mit der Maus)
+3. Wie starte ich manuell einen Flow über einen Inject Knoten? (Klick auf den kleinen Auslösebutton vor dem Knoten)
 
 
 
