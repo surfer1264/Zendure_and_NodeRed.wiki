@@ -16,13 +16,13 @@ Wir ändern in unserem Testflow in der Konfiguration des `current_state` Knoten 
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/67017072-4698-423a-98b3-b0c3893e6d97" />
 
-des `current_state` Knoten hat
+des `current_state` Knoten hat nun
 - zwei Ausgänge 
 - einen für "Bedingung ist WAHR" (oben)
 - einen für "Bedingung ist "FALSCH"(unten)
 
 ontop
-- an den unteren Ausgang noch einen Debug-Knoten hängen 
+- hängen wir an den unteren Ausgang noch einen Debug-Knoten ran
 
 <img width="900" height="250" alt="image" src="https://github.com/user-attachments/assets/d9c35686-6748-47a4-965d-195977b66053" />
 
