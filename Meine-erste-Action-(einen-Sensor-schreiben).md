@@ -68,8 +68,8 @@ In NodeRed setzen sich die Aktionen aus Domain und Action zusammen:
 - input.number.set_value
 - usw.
 
-## Kontrollübung
 
+## Kontrollübung
 
 - Welche Aktionen sind möglich für einen Helfer mit dem Typ `input_button` (Richtig: input_button.press)
 - Ergänzt den Flow um einen weiteren **current-state-Knoten** (der gleiche Node wie für das Auslesen des SoC)
