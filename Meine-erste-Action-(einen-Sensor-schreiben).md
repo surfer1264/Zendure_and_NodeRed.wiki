@@ -11,9 +11,9 @@ Wir nutzen den bestehenden Testflow und erweitern diesen.
 
 ## mein erster Helfer in HA
 
-Ein Helfer ist eine Entität (oder Sensor), den wir selbst verwalten in HA und die nicht durch ein Gerät oder eine Integration zur Verfügung gestellt wird.
+In Home Assistant sind Helfer (Helpers) interne Hilfs-Entitäten, mit denen du Zustände, Werte oder Steuerlogik speichern und verwenden kannst – ohne ein echtes Gerät zu benötigen. Sie werden häufig in Automationen, Skripten oder in Node-RED-Flows genutzt.
 
-Folgt den Schritten auf dem Bild und legt einen Helfer an, den den Namen __batterie_kritisch__ trägt und ein __Boolean__ ist.
+Folgt den Schritten auf dem Bild und legt einen **Helfer** an, den den Namen __batterie_kritisch__ trägt und ein __Boolean__ ist.
 Der Einstieg erfolgt über **Einstellungen => Geräte&Dienste**
 
 Nach Abschluss existiert:  `input_boolean.batterie_kritisch`
@@ -44,6 +44,10 @@ Was macht der Knoten?
 
 ## Mehr Wissen rund um Helfer und Aktionen
 
+Helfer und Aktionen haben eine enge Verbindung. Es gibt keine generischen Aktionen. Die folgende Tabelle zeigt eine Auswahl
+
+
+
 Helper | Domain | Wichtige Actions
 -- | -- | --
 Toggle Helper | input_boolean | turn_on, turn_off, toggle
@@ -57,6 +61,10 @@ Timer Helper | timer | start, pause, cancel, finish, reload
 Scene Helper | scene | turn_on, reload
 Group Helper | group | turn_on, turn_off, toggle (abhängig vom Typ)
 
+In NodeRed setzen sich die Aktionen aus Domain und Action zusammen:
+- input_boolean.turn_on
+- input.number.set_value
+- usw.
 
 ## Kontrollübung
 
