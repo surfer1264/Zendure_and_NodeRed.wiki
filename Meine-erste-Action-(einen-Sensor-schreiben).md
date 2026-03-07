@@ -11,7 +11,9 @@ Wir nutzen den bestehenden Testflow und erweitern diesen.
 
 ## mein erster Helfer in HA
 
-In Home Assistant sind Helfer (Helpers) interne Hilfs-Entitäten, mit denen du Zustände, Werte oder Steuerlogik speichern und verwenden kannst – ohne ein echtes Gerät zu benötigen. Sie werden häufig in Automationen, Skripten oder in Node-RED-Flows genutzt.
+In Home Assistant sind **Helfer (Helpers)** interne Hilfs-Entitäten, mit denen du Zustände, Werte oder Steuerlogik speichern und verwenden kannst – ohne ein echtes Gerät zu benötigen. Sie werden häufig in Automationen, Skripten oder in Node-RED-Flows genutzt.
+
+Mehr zu Helfern und deren Aktionen: siehe weiter unten.
 
 Folgt den Schritten auf dem Bild und legt einen **Helfer** an, den den Namen __batterie_kritisch__ trägt und ein __Boolean__ ist.
 Der Einstieg erfolgt über **Einstellungen => Geräte&Dienste**
@@ -68,6 +70,8 @@ In NodeRed setzen sich die Aktionen aus Domain und Action zusammen:
 
 ## Kontrollübung
 
+
+- Welche Aktionen sind möglich für einen Helfer mit dem Typ `input_button` (Richtig: input_button.press)
 - Ergänzt den Flow um einen weiteren **current-state-Knoten** (der gleiche Node wie für das Auslesen des SoC)
 - Lest in diesem Knoten den `input_boolean.batterie_kritisch` aus
 - Deploy
