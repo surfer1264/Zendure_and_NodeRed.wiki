@@ -41,7 +41,23 @@ Nach Abschluss existiert:  `input_boolean.batterie_kritisch`
 Was macht der Knoten?
 
 - Die action `input_boolean.turn_on` setzt den Sensor `input_boolean.batterie_kritisch` auf "on"
-- 
+
+## Mehr Wissen rund um Helfer und Aktionen
+
+Helper | Domain | Wichtige Actions
+-- | -- | --
+Toggle Helper | input_boolean | turn_on, turn_off, toggle
+Number Helper | input_number | set_value, increment, decrement
+Text Helper | input_text | set_value
+Select Helper | input_select | select_option, select_next, select_previous, set_options
+Date/Time Helper | input_datetime | set_datetime
+Button Helper | input_button | press
+Counter Helper | counter | increment, decrement, reset, set_value
+Timer Helper | timer | start, pause, cancel, finish, reload
+Scene Helper | scene | turn_on, reload
+Group Helper | group | turn_on, turn_off, toggle (abhängig vom Typ)
+
+
 ## Kontrollübung
 
 - Ergänzt den Flow um einen weiteren **current-state-Knoten** (der gleiche Node wie für das Auslesen des SoC)
