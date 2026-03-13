@@ -19,7 +19,7 @@ Wir ändern in unserem Testflow in der Konfiguration des `current_state` Knoten 
 des `current_state` Knoten hat nun
 - zwei Ausgänge 
 - einen für "Bedingung ist WAHR" (oben)
-- einen für "Bedingung ist "FALSCH"(unten)
+- einen für "Bedingung ist FALSCH"(unten)
 
 ontop
 - hängen wir an den unteren Ausgang noch einen Debug-Knoten ran
