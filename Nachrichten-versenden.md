@@ -28,4 +28,14 @@ Die Nachricht besteht aus zwei Wertpaaren
 - title: Wert
   - Schlüsselwort “title”: Wert “Zustand”
 
+## Methode
+
+Woher wissen wir aber nun, welche Daten in welchem Format zu übergeben sind? Wir schauen uns den Konfigurationsdialog nochmal genauer an.
+
+- zu vielen Aktionen gibt es eine Hilfestellung (siehe 2)
+- oft gibt es ein load example (siehe 1)
+- das Example wird oben im Feld data (siehe 3) angezeigt.
+
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3bb763b0-3bb5-4161-a517-a3f629a030ed" />
 
