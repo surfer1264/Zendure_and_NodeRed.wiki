@@ -7,3 +7,4 @@
 - [5. Das Nachrichtenkonzept](https://github.com/surfer1264/Zendure_and_NodeRed/wiki/Das-Nachrichten-Konzept)
 - [6. erste Action Schreiben](https://github.com/surfer1264/Zendure_and_NodeRed/wiki/Meine-erste-Action-(einen-Sensor-schreiben))
 - [7. Auswertung von Grenzwerten](https://github.com/surfer1264/Zendure_and_NodeRed/wiki/Auswertung-von-Grenzwerten-(SoC-Limit))
+- [8. Nachrichten versenden](https://github.com/surfer1264/Zendure_and_NodeRed/wiki/Nachrichten-versenden)
