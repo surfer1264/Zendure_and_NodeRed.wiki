@@ -39,3 +39,8 @@ Woher wissen wir aber nun, welche Daten in welchem Format zu übergeben sind? Wi
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3bb763b0-3bb5-4161-a517-a3f629a030ed" />
 
+## Ergebnis
+
+Nach einem Deploy und Start des Flows über den Inject Node sollte in der linken Spalte eine Benachrichtigung eingehen.
+
+<img width="900” alt="image" src="https://github.com/user-attachments/assets/41e79e4a-95e2-4125-b2ee-99e65871c8bc" />
