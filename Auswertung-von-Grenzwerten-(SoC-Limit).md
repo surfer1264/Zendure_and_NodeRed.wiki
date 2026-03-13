@@ -9,7 +9,7 @@ Der Helfer `Batterie_kritisch` soll nur auf "on"  gesetzt werden, wenn der Batte
 
 ## current-state Knoten kann Entscheidungen treffen 
 
-Wir ändern in unserem Testflow in der Konfiguration des `current_state` Knoten zwei Dinge (siehe Bild)
+Wir ändern in unserem Testflow in der Konfiguration des `current_state` Knoten (um den SoC abzuholen) zwei Dinge (siehe Bild)
 
 - if state < 10
 - msg.payload wird als "number" (Zahl) weitergegeben
