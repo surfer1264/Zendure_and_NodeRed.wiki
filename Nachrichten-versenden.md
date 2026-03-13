@@ -9,3 +9,9 @@ Wir nutzten wieder einen action-Knoten und ziehen diesen in den Arbeitsberreich 
 Wir wählen nun die Aktion aus, siehe Bild.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/ab91fce2-0be6-4191-a035-5af19b90871c" />
+
+Wir geben dem Action Knoten noch einen Namen
+
+Und definieren die Nachricht , die im Benchrichtigungafenster in der linken Spalte von HA zu sehen sein wird.
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/02ae492b-ca14-4cbf-9939-1f95f975e5c5" />
