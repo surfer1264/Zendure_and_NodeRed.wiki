@@ -20,7 +20,7 @@ Dieser Knoten lauscht auf dem Event-Bus und fängt die für ihn bestimmten Nachr
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/10e52c94-2f96-400f-8780-97ad3550eaa6" />
 
-3️⃣ Bedingung: WIr setzen die Bedingung if state < 10
+3️⃣ Bedingung: Wir setzen die Bedingung if state < 10. Hier kann man übrigen auch die Dauer angeben, die die Änderung existieren muss. Beispiel: Der Status < 10 muss mind. 60 Sekunden anhalten, bevor irgendwas passiert.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/02721023-fcff-43be-9938-74b199785043" />
 
