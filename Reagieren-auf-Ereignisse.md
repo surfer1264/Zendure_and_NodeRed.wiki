@@ -16,11 +16,11 @@ Dieser Knoten lauscht auf dem Event-Bus und fängt die für ihn bestimmten Nachr
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/7bb228d3-7f95-48d3-9800-59c86372f6f5" />
 
-2️⃣ Konfiguration
+2️⃣ Konfiguration: Wir wählen den Sensor unseres Batterieladezustands aus
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/10e52c94-2f96-400f-8780-97ad3550eaa6" />
 
-3️⃣ Bedingung 
+3️⃣ Bedingung: WIr setzen die Bedingung if state < 10
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/02721023-fcff-43be-9938-74b199785043" />
 
