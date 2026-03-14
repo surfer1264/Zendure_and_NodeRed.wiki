@@ -15,7 +15,7 @@ In Home Assistant sind **Helfer (Helpers)** interne Hilfs-Entitäten, mit denen 
 
 Mehr zu Helfern und deren Aktionen: siehe weiter unten.
 
-Folgt den Schritten auf dem Bild und legt einen **Helfer** an, den den Namen __batterie_kritisch__ trägt und ein __Boolean__ ist.
+Folgt den Schritten auf dem Bild und legt einen **Helfer** an, der den Namen __batterie_kritisch__ trägt und ein __Boolean__ ist.
 Der Einstieg erfolgt über **Einstellungen => Geräte&Dienste**
 
 Nach Abschluss existiert:  `input_boolean.batterie_kritisch`
