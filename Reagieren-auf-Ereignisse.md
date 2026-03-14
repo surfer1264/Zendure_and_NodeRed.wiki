@@ -4,7 +4,7 @@
 
 Bisher wird der Flow aber getriggert von einem `inject Knoten` , der manuell oder zeitgesteuert ist.
 
-Wie eingangs beschrieben: HA ist ein ereignisgesteuertes System. Es speichert Daten und jede Veränderung kann einen Aktion auslösen
+Wie eingangs beschrieben: HA ist ein **ereignisgesteuertes** System. Es speichert Daten und jede Veränderung kann einen Aktion auslösen.
 
 ## der event-state Knoten
 
