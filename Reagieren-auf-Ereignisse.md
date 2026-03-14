@@ -1,0 +1,25 @@
+- Wir können Sensoren auswerten (`current-state Knoten`)
+- Wir können Aktionen veranlassen (`action Knoten`)
+- Wir können NAchrichten erzeugen (auch ein `action Knoten`)
+
+Bisher wird der Flow aber getriggert von einem `inject Knoten` , der manuell oder zeitgesteuert ist.
+
+Wie eingangs beschrieben: HA ist ein ereignisgesteuertes System. Es speichert Daten und jede Veränderung kann einen Aktion auslösen
+
+## der event-state Knoten
+
+Dieser Knoten wird fast genauso konfiguriert, wie der `current-state Knoten`
+
+1️⃣ `event-state` Knoten in den Arbeitsbereich ziehen
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/7bb228d3-7f95-48d3-9800-59c86372f6f5" />
+
+2️⃣ Konfiguration
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/10e52c94-2f96-400f-8780-97ad3550eaa6" />
+
+3️⃣ Bedingung 
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/02721023-fcff-43be-9938-74b199785043" />
+
+
