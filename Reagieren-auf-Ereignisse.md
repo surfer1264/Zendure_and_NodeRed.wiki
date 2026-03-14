@@ -28,13 +28,13 @@ Dieser Knoten lauscht auf dem Event-Bus und fängt die für ihn bestimmten Nachr
 
 Der Flow sieht jetzt etwas wild aus, nach dem Herstellen der Verknüpfungen.
 
-Deploy nicht vergessen und WARTEN. Bei JEDER Änderung des SoC wird jetzt eine Meldung in der linken Seitenleiste des HA auftauchen.
+**Deploy** nicht vergessen und WARTEN. Bei **JEDER Änderung des SoC** wird jetzt eine Meldung in der linken Seitenleiste des HA auftauchen.
 
-Unter dem event-state Knoten (Name SoC Event) steht das kleine Wörtchen "running". Dies bedeutet: "Ich warte auf eine Nachricht"
+Unter dem `event-state Knoten` (Name SoC Event) steht das kleine Wörtchen "running". Dies bedeutet: "Ich warte auf eine Nachricht"
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/86d96533-4eb7-482d-afc6-901e1a5c04a6" />
 
-Nach einer kurzen Zeit steht unter dem Knoten ein "53 at Mar 154, 14:25". Der Soc hat sich verändert auf den Wert 53 um 14:25. In der linken Seitenleiste habt Ihr nun eine Nachricht.
+Nach einer kurzen Zeit steht unter dem Knoten eine "53 at Mar 154, 14:25". Der Soc hat sich verändert auf den Wert 53% um 14:25. In der linken Seitenleiste habt Ihr nun eine Nachricht.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/b55ffb25-8b64-4196-b03a-5bcd9e1d5397" />
 
