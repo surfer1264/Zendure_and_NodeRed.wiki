@@ -52,7 +52,7 @@ Helfer und Aktionen haben eine enge Verbindung. Es gibt keine generischen Aktion
 
 Helper | Domain | Wichtige Actions
 -- | -- | --
-Toggle Helper | input_boolean | turn_on, turn_off, toggle
+Toggle Helper | **input_boolean** | **turn_on**, turn_off, toggle
 Number Helper | input_number | set_value, increment, decrement
 Text Helper | input_text | set_value
 Select Helper | input_select | select_option, select_next, select_previous, set_options
