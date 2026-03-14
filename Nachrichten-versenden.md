@@ -44,5 +44,9 @@ Woher wissen wir aber nun, welche Daten in welchem Format zu übergeben sind und
 
 Nach einem Deploy und Start des Flows über den Inject Node sollte in der linken Spalte eine Benachrichtigung eingehen.
 
+Wir schauen nochmal auf den Nachrichtenaufbau und vergleiche das mit der Nachricht in der linken Seitenleiste von HA.
+
+`{"message":"SOC {{payload}}%","title":"Zustand"}`
+
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/f8bc22da-6fc3-46e9-91d9-475c918ef8bb" />
 
