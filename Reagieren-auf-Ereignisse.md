@@ -10,6 +10,8 @@ Wie eingangs beschrieben: HA ist ein ereignisgesteuertes System. Es speichert Da
 
 Dieser Knoten wird fast genauso konfiguriert, wie der `current-state Knoten`
 
+Dieser Knoten lauscht auf dem Event-Bus und fängt die für ihn bestimmten Nachrichten ab. Konkret konfigurieren wir den Knoten so, dass er die Nachrichten zum Batterieladezustand abhört. Jede Änderung wird diesen Knoten triggern.
+
 1️⃣ `event-state` Knoten in den Arbeitsbereich ziehen
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/7bb228d3-7f95-48d3-9800-59c86372f6f5" />
