@@ -35,7 +35,7 @@ Woher wissen wir aber nun, welche Daten in welchem Format zu übergeben sind und
 - zu vielen Aktionen gibt es eine **Hilfestellung** (siehe 2 im Bild)
 - oft gibt es ein **load example** (siehe 1 im Bild)
 - das **Example** wird oben im Feld data (siehe 3 im Bild) angezeigt und daran kann man sich dann orientieren
-- wenn man in den gezeigten String/Example noch {{payload}} einfügt, dann übernimmt man den zugelieferten Wert aus dem vorherigen Knoten
+- wenn man in den gezeigten String/Example noch `{{payload}`} einfügt, dann übernimmt man den zugelieferten Wert aus dem vorherigen Knoten
 
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/3bb763b0-3bb5-4161-a517-a3f629a030ed" />
