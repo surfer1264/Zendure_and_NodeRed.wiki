@@ -42,7 +42,7 @@ Wir starten den FLow und schauen auf das Ergebnis im Debug-Register
 ## Kontrollfrage
 
 - Wie beeinflusse ich, ob der Wert eines Sensors als **String** oder als **Zahl** weitergegeben wird?
-- Wie lege ich in einem State-Knoten eine Bedingung an? 
+- Wie lege ich in einem State-Knoten eine Bedingung an? Ändert die Bedingung von "<" in "<="
 
 ## Der Flow als Code
 
