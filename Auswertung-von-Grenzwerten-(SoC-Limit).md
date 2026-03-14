@@ -31,19 +31,18 @@ Wir starten den FLow und schauen auf das Ergebnis im Debug-Register
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/5448e7a5-41ad-416c-b2f5-275277e0d0a0" />
 
-- (1) im  Beispiel liefert der Knoten 100 (Akku gerade voll), voran gestellt ein rotes Karo, ROT steht für "die Bedingung kleiner 10 ist" NICHT WAHR
-- (2) der Debug-Knoten `debug 6` zeigt die 100
+- (1) im  Beispiel liefert der Knoten 100 (Akku gerade voll), voran gestellt ein rotes Karo, ROT steht für "die Bedingung kleiner 10 ist" NICHT WAHR, es wird also der untere Ausgang desKnotens benutzt (der `debug 6` wird angesteuert)
+- (2) der Debug-Knoten `debug 6` zeigt die 100 (den Wert des SoC)
 - (3) im Debug-Register sieht man die Nachricht mit der payload: 100 und nicht mit der payload: "100" 
 - 100 oder "100" macht einen Unterschied, wenn man den Wert weiter verarbeiten will
   - 100 (numerisch)
   - "100" (String)
 
 
-
-
 ## Kontrollfrage
 
 - Wie beeinflusse ich, ob der Wert eines Sensors als **String** oder als **Zahl** weitergegeben wird?
+- Wie lege ich in einem State-Knoten eine Bedingung an? 
 
 ## Der Flow als Code
 
