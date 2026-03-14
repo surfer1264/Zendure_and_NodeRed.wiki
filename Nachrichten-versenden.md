@@ -6,7 +6,7 @@ Wie kann man Nachrichten versenden, die vielleicht über Ausnahmesituationen inf
 
 Wir nutzten wieder einen `action-Knoten` und ziehen diesen in den Arbeitsbereich und verknüpfen den wie gezeigt.
 
-Wir wählen nun die **Aktion **aus, siehe Bild.
+Wir wählen nun die **Aktion** aus, siehe Bild.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/ab91fce2-0be6-4191-a035-5af19b90871c" />
 
