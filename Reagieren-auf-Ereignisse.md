@@ -1,6 +1,6 @@
 - Wir können Sensoren auswerten (`current-state Knoten`)
 - Wir können Aktionen veranlassen (`action Knoten`)
-- Wir können NAchrichten erzeugen (auch ein `action Knoten`)
+- Wir können Nachrichten erzeugen (auch ein `action Knoten`)
 
 Bisher wird der Flow aber getriggert von einem `inject Knoten` , der manuell oder zeitgesteuert ist.
 
