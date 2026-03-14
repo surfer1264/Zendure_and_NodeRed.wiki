@@ -24,4 +24,13 @@ Dieser Knoten lauscht auf dem Event-Bus und fängt die für ihn bestimmten Nachr
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/02721023-fcff-43be-9938-74b199785043" />
 
+## Der event-Flow
+
+Der Flow sieht jetzt etwas wild aus, nach dem Herstellen der Verknüpfungen.
+
+Deploy nicht vergessen und WARTEN. Bei JEDER Änderung des SoC wird jetzt eine Meldung in der linken Seitenleiste des HA auftauchen.
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/86d96533-4eb7-482d-afc6-901e1a5c04a6" />
+
+
 
